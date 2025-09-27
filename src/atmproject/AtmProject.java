@@ -43,15 +43,20 @@ public class AtmProject {
 
         System.out.println("Enter your 4-digit pin: ");
         for (int i = 1; i <= 3; i++) {
-            final int PIN = x.nextInt();
-            if (predefinedPIN == PIN) {
-                System.out.println("PIN successfully verified !!");
-                Authentication = true;
-                break;
+            if (x.hasNextInt()) {
+                final int PIN = x.nextInt();
+                if (predefinedPIN == PIN) {
+                    System.out.println("PIN successfully verified !!");
+                    Authentication = true;
+                    break;
+                } else {
+                    System.out.println("Incorrect PIN!!\n"
+                            + "Attempts left : " + (3 - i));
+                }
             } else {
-                System.out.println("Incorrect PIN!!\n"
+                System.out.println("Invalid PIN! Please enter numbers only.\n"
                         + "Attempts left : " + (3 - i));
-
+                x.next(); // Clear the invalid input
             }
 
         }
