@@ -9,14 +9,14 @@ public class AtmProject {
     public static void deposit(int amount) {
         if (amount > 0) {
             int c = balance += amount;
-            System.out.println("Amount deposited successfully: " + c);
+            System.out.println("Amount deposited sccessfully: " + c);
 
         } else {
             System.out.println("Invalid Amount !!");
         }
 
     }
-
+// git testing
     public static void withdraw(int amount) {
         if (amount > 0 && amount <= balance) {
             int c = balance -= amount;
@@ -65,7 +65,7 @@ public class AtmProject {
             System.out.println("2.Withdraw ");
             System.out.println("3.check Balance ");
             System.out.println("4.Exit Main Menu");
-
+            
             System.out.println("Enter your choice (1-4) : ");
             int choice = x.nextInt();
 
